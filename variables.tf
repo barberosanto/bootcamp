@@ -62,7 +62,17 @@ variable "cluster_alloy_cpu" {
   description = "CPU do cluster alloydb"
   type        = number
   default     = 2
-  
+
 }
 
+variable "enable_alloydb" {
+  description = "Se true, cria o cluster AlloyDB. Se false, ignora a criação."
+  type        = bool
+  default     = false
+}
 
+variable "alloydb_password" {
+  description = "Senha para o usuário inicial do AlloyDB. Deve ser forte e segura."
+  type        = string
+  sensitive   = true
+}
