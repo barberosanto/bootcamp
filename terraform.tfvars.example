@@ -1,0 +1,27 @@
+# Exemplo de configuração de variáveis do Terraform.
+# Renomeie este arquivo para "terraform.tfvars" e preencha com seus próprios valores.
+
+# ID do seu projeto no Google Cloud
+gcp_project = "seu-id-de-projeto-gcp"
+
+# Região onde os recursos serão criados
+region = "us-east1"
+
+# Nomes para a VPC e Subnet
+vpc_name    = "minha-vpc"
+subnet_name = "minha-subnet"
+
+# Configurações do Cluster GKE
+gke_cluster_name = "meu-cluster-gke"
+node_pool_name   = "meu-node-pool"
+machine_type     = "e2-medium"
+disk_size        = 50
+node_count       = 2
+
+# Para habilitar a criação do AlloyDB, mude para 'true'
+enable_alloydb = false
+
+# Se 'enable_alloydb' for 'true', defina as configurações abaixo
+cluster_alloy_id  = "meu-cluster-alloydb"
+cluster_alloy_cpu = 2
+alloydb_password  = "REPLACE_WITH_A_STRONG_PASSWORD"
